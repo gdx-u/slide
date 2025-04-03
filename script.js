@@ -89,7 +89,7 @@ async function shuffle() {
         let to_swap = els[Math.floor(Math.random() * els.length)];
         if (!move(to_swap)) i--;
         else just_moved = to_swap.id.split(",").map(Number);
-        if (w <= 4) await sleep(50);
+        if (w * h <= 16) await sleep(50);
     }
     shuffling = false;
 }
