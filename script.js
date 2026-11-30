@@ -24,7 +24,7 @@ function format() {
 function color_el(el) {
     let [bg, font] = color(Number(el.innerText));
     // el.style.backgroundColor = bg;
-    el.style.color = font;
+    // el.style.color = font;
 }
 
 function color(num) {
